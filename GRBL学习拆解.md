@@ -14,7 +14,7 @@ Welcome to the Grbl_Esp32 wiki!
 ## [platformio.ini](https://github.com/SHAR-K/Grbl_Esp32/blob/main/platformio.ini)
 该文件配置板子主要信息，芯片，波特率等，按需配置  
 ## [Grbl_Esp32.ino](https://github.com/SHAR-K/Grbl_Esp32/blob/main/Grbl_Esp32/Grbl_Esp32.ino)  
-arduino标准循环，从此处开始[ctrl+左键]开始深入学习grbl
+arduino标准循环，从此处开始`ctrl+左键`开始深入学习grbl
 ```
 void setup() {  //初始化grbl
     grbl_init();
@@ -22,3 +22,7 @@ void setup() {  //初始化grbl
 void loop() {   //grbl主循环开始
     run_once();
 }
+```
+### grbl_init()  
+该文件进行了grbl一些功能的初始化，包含了最主要的库文件  //需要链接到后面的库解析
+`#include "grbl.h"`
