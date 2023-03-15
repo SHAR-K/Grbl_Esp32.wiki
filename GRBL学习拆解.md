@@ -24,5 +24,5 @@ void loop() {   //grbl主循环开始
 }
 ```
 ### grbl_init()  
-该文件进行了grbl一些功能的初始化，包含了最主要的库文件  //需要链接到后面的库解析
-`#include "grbl.h"`
+该文件进行了grbl一些功能的初始化，包含了最主要的库文件  //需要链接到后面的库解析  
+[`#include "grbl.h"`](https://github.com/SHAR-K/Grbl_Esp32/blob/main/Grbl_Esp32/Grbl_Esp32.ino)  
