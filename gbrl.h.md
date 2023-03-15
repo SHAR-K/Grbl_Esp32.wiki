@@ -1,9 +1,10 @@
 # [gbrl.h](https://github.com/SHAR-K/Grbl_Esp32/tree/main/Grbl_Esp32/src/grbl.h)
 以下为该文件所包含了所有的库，逐步进行分析
+
+`//#include <sdkconfig.h>`  
+[`#include <Arduino.h>`](https://github.com/SHAR-K/Grbl_Esp32/wiki/Arduino.h)  
+[`#include <EEPROM.h>`](https://github.com/SHAR-K/Grbl_Esp32/wiki/EEPROM.h)  
 ```
-//#include <sdkconfig.h>
-#include <Arduino.h> 
-#include <EEPROM.h>
 #include <driver/rmt.h>
 #include <esp_task_wdt.h>
 #include <freertos/task.h>
@@ -33,7 +34,8 @@
 #include "GCode.h"
 #include "Planner.h"
 #include "CoolantControl.h"
-#include "Limits.h"
+```
+[`#include "Limits.h"`](https://github.com/SHAR-K/Grbl_Esp32/wiki/Limits.h)  
 #include "MotionControl.h"
 #include "Protocol.h"
 #include "Uart.h"
@@ -51,7 +53,7 @@
 
 #include "UserOutput.h"
 
-#include <Wire.h>
+[`#include <Wire.h>`](https://github.com/SHAR-K/Grbl_Esp32/wiki/Wire.h)  
 
 // Do not guard this because it is needed for local files too
 #include "SDCard.h"
