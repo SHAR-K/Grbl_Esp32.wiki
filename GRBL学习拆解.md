@@ -10,3 +10,15 @@ Welcome to the Grbl_Esp32 wiki!
 # 开发环境
 开发环境：vscode  
 需要安装插件platformIO。安装后可编译，烧录  
+# 启动顺序
+## [platformio.ini](https://github.com/SHAR-K/Grbl_Esp32/blob/main/platformio.ini)
+该文件配置板子主要信息，芯片，波特率等，按需配置  
+## [Grbl_Esp32.ino](https://github.com/SHAR-K/Grbl_Esp32/blob/main/Grbl_Esp32/Grbl_Esp32.ino)  
+arduino标准循环，从此处开始[ctrl+左键]开始深入学习grbl
+```
+void setup() {  //初始化grbl
+    grbl_init();
+}
+void loop() {   //grbl主循环开始
+    run_once();
+}
